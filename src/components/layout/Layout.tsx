@@ -1,5 +1,6 @@
+import { ReactNode } from "react";
 import { Box, useTheme } from "@mui/material";
-import { Outlet, ReactNode } from "@tanstack/react-router";
+import { Outlet } from "@tanstack/react-router";
 
 import { useSidebarIsOpen } from "@src/store/sidebar.store";
 import { Header } from "../header/Header";
